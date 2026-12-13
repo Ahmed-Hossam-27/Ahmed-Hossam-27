@@ -13,7 +13,7 @@
   <br>
   building distinctive interfaces and bringing concepts to life through code.
 </p>
----
+
 
 <h2 align="left"> About Me</h2>
 
@@ -89,3 +89,24 @@
 </p>
 
 ---
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <i>I'm always open to discussing new ideas, creative projects, and opportunities.</i>
+</p>
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://www.instagram.com/ahmed_.hossam27/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="YOUR_GITHUB_URL">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<h3 align="center">Thanks for visiting! 👋</h3>
+
